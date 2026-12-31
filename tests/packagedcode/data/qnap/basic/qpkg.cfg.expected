@@ -1,0 +1,83 @@
+[
+  {
+    "type": "qpkg",
+    "namespace": null,
+    "name": "Hello",
+    "version": "1.0.0",
+    "qualifiers": {},
+    "subpath": null,
+    "primary_language": null,
+    "description": "A Hello World Example!",
+    "release_date": null,
+    "parties": [
+      {
+        "type": "person",
+        "role": "author",
+        "name": "Hello",
+        "email": null,
+        "url": null
+      }
+    ],
+    "keywords": [],
+    "homepage_url": null,
+    "download_url": null,
+    "size": null,
+    "sha1": null,
+    "md5": null,
+    "sha256": null,
+    "sha512": null,
+    "bug_tracking_url": null,
+    "code_view_url": null,
+    "vcs_url": null,
+    "copyright": null,
+    "holder": null,
+    "declared_license_expression": "gpl-3.0",
+    "declared_license_expression_spdx": "GPL-3.0-only",
+    "license_detections": [
+      {
+        "license_expression": "gpl-3.0",
+        "license_expression_spdx": "GPL-3.0-only",
+        "matches": [
+          {
+            "license_expression": "gpl-3.0",
+            "license_expression_spdx": "GPL-3.0-only",
+            "from_file": null,
+            "start_line": 1,
+            "end_line": 1,
+            "matcher": "1-hash",
+            "score": 100.0,
+            "matched_length": 6,
+            "match_coverage": 100.0,
+            "rule_relevance": 100,
+            "rule_identifier": "gpl-3.0_34.RULE",
+            "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/gpl-3.0_34.RULE",
+            "matched_text": "GNU General Public License v3.0"
+          }
+        ],
+        "identifier": "gpl_3_0-20900416-be2e-88d9-e837-a9ef991284fa"
+      }
+    ],
+    "other_license_expression": null,
+    "other_license_expression_spdx": null,
+    "other_license_detections": [],
+    "extracted_license_statement": "GNU General Public License v3.0",
+    "notice_text": null,
+    "source_packages": [],
+    "file_references": [],
+    "is_private": false,
+    "is_virtual": false,
+    "extra_data": {
+      "display_name": "Hello World",
+      "rc_num": "101",
+      "service_program": "Hello.sh",
+      "webui": "/",
+      "web_port": "9999"
+    },
+    "dependencies": [],
+    "repository_homepage_url": null,
+    "repository_download_url": null,
+    "api_data_url": null,
+    "datasource_id": "qnap_qpkg_cfg",
+    "purl": "pkg:qpkg/Hello@1.0.0"
+  }
+]

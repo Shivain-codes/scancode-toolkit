@@ -742,6 +742,13 @@ parsers in scancode-toolkit during documentation builds.
      - ``pubspec_yaml``
      - dart
      - https://dart.dev/tools/pub/pubspec
+   * - QNAP QPKG qpkg.cfg package metadata file
+     - ``*/qpkg.cfg``
+     - ``qpkg``
+     - ``linux``, ``win``, ``mac``
+     - ``qnap_qpkg_cfg``
+     - None
+     - https://github.com/qnap-dev/QDK
    * - pip requirements file
      - ``*requirement*.txt``
        ``*requirement*.pip``

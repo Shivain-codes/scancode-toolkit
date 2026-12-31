@@ -34,6 +34,7 @@ from packagedcode import nuget
 from packagedcode import opam
 from packagedcode import phpcomposer
 from packagedcode import pubspec
+from packagedcode import qnap
 from packagedcode import pypi
 from packagedcode import readme
 from packagedcode import rpm
@@ -167,6 +168,8 @@ APPLICATION_PACKAGE_DATAFILE_HANDLERS = [
 
     pubspec.DartPubspecYamlHandler,
     pubspec.DartPubspecLockHandler,
+
+    qnap.QnapQpkgCfgHandler,
 
     pypi.PipfileHandler,
     pypi.PipfileLockHandler,
