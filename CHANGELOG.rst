@@ -4,6 +4,10 @@ Changelog
 Next release
 --------------
 
+- Add support for collecting package data from Nimble (``.nimble``)
+  manifests for the Nim programming language.
+  https://github.com/aboutcode-org/scancode-toolkit/issues/2850
+
 - Bump spdx-tools to v0.8.5 and un-pin spdx-tools to fix dependency
   resolution issues.
 

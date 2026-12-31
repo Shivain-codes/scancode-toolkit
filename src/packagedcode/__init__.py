@@ -29,6 +29,7 @@ from packagedcode import golang
 from packagedcode import haxe
 from packagedcode import maven
 from packagedcode import misc
+from packagedcode import nimble
 from packagedcode import npm
 from packagedcode import nuget
 from packagedcode import opam
@@ -147,6 +148,8 @@ APPLICATION_PACKAGE_DATAFILE_HANDLERS = [
     misc.NsisInstallerHandler,
     misc.SharArchiveHandler,
     misc.SquashfsImageHandler,
+    nimble.NimbleManifestHandler,
+
     npm.NpmPackageJsonHandler,
     npm.NpmPackageLockJsonHandler,
     npm.NpmShrinkwrapJsonHandler,
